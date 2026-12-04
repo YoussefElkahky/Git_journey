@@ -29,24 +29,58 @@ git/
 ├── lib/
 │   ├── greeter.sh
 │   └── hello.sh
-└── documentation/
-    ├── git-setup.md
-    ├── git-commits.md
-    ├── git-history.md
-    ├── git-check-it-out.md
-    ├── git-tags.md
-    ├── git-changed-your-mind.md
-    ├── git-move-it.md
-    ├── git-blobs-trees-and-commits.md
-    ├── git-branching.md
-    ├── git-conflicts-merging-and-rebasing.md
-    ├── git-local-and-remote-repositories.md
-    └── git-bare-repositories.md
+├── documentation/
+│   ├── git-setup.md
+│   ├── git-commits.md
+│   ├── git-history.md
+│   ├── git-check-it-out.md
+│   ├── git-tags.md
+│   ├── git-changed-your-mind.md
+│   ├── git-move-it.md
+│   ├── git-blobs-trees-and-commits.md
+│   ├── git-branching.md
+│   ├── git-conflicts-merging-and-rebasing.md
+│   ├── git-local-and-remote-repositories.md
+│   └── git-bare-repositories.md
+└── Modules/
+    ├── 01.md
+    ├── 02.md
+    ├── 03.md
+    ├── 04.md
+    ├── 05.md
+    ├── 06.md
+    ├── 07.md
+    ├── 08.md
+    ├── 09.md
+    ├── 10.md
+    ├── 11.md
+    └── 12.md
 ```
 
-## Practical Modules
+## Project Modules
 
-Each module has its own documentation file describing the objective, commands and workflow, challenges encountered, solutions, and lessons learned.
+The project is organized into 12 practical modules.
+
+The `Modules/` directory contains the commands and execution steps performed throughout the project. Each file records the practical work for its corresponding module.
+
+The `documentation/` directory contains detailed reports explaining the objectives, procedures, challenges, solutions, and lessons learned from each module.
+
+### Practical Command Logs
+
+1. [Module 01](Modules/01.md)
+2. [Module 02](Modules/02.md)
+3. [Module 03](Modules/03.md)
+4. [Module 04](Modules/04.md)
+5. [Module 05](Modules/05.md)
+6. [Module 06](Modules/06.md)
+7. [Module 07](Modules/07.md)
+8. [Module 08](Modules/08.md)
+9. [Module 09](Modules/09.md)
+10. [Module 10](Modules/10.md)
+11. [Module 11](Modules/11.md)
+12. [Module 12](Modules/12.md)
+
+### Detailed Documentation
 
 1. [Git Setup](documentation/git-setup.md)
 2. [Git Commits](documentation/git-commits.md)
@@ -103,7 +137,11 @@ git tag -n
 git status
 ```
 
-The documentation and Git history should be reviewed together: the documentation explains the reasoning and process, while the history provides the actual record of repository changes.
+The command logs, detailed documentation, and Git history should be reviewed together:
+
+- `Modules/` demonstrates the commands and practical execution.
+- `documentation/` explains the reasoning, process, and lessons learned.
+- Git history provides the record of repository changes.
 
 ## Learning Approach
 
